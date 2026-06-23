@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "489894413642",
+    "firebase_url": "https://sokoban-game-8bfa4-default-rtdb.firebaseio.com",
+    "project_id": "sokoban-game-8bfa4",
+    "storage_bucket": "sokoban-game-8bfa4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489894413642:android:fe26138441c11ec835adb3",
+        "android_client_info": {
+          "package_name": "com.SOHMA.Sokoban"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJHd36momj3HpG02Vll0OhniBRVghECEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
