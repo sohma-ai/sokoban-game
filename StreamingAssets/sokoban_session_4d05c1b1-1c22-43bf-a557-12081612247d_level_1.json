@@ -1,0 +1,1084 @@
+{
+  "session_id": "4d05c1b1-1c22-43bf-a557-12081612247d",
+  "player_id": "2a81c35e9bbc4bbcd8aaf3acc147b1522c3da8eb",
+  "level": 1,
+  "timestamp_start": "2026-07-07T22:01:46.8670485Z",
+  "timestamp_end": "2026-07-07T22:05:14.1428825Z",
+  "window_duration_ms": 10000,
+  "keypresses": [
+    {
+      "key": "Right",
+      "move_number": 1,
+      "timestamp": "2026-07-07T22:05:00.9612028Z",
+      "time_since_last_move": 0,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 166.932724
+    },
+    {
+      "key": "Right",
+      "move_number": 2,
+      "timestamp": "2026-07-07T22:05:01.2448712Z",
+      "time_since_last_move": 288,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 167.220779
+    },
+    {
+      "key": "Down",
+      "move_number": 3,
+      "timestamp": "2026-07-07T22:05:01.5344821Z",
+      "time_since_last_move": 289,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 167.509842
+    },
+    {
+      "key": "Left",
+      "move_number": 4,
+      "timestamp": "2026-07-07T22:05:01.7744916Z",
+      "time_since_last_move": 239,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 167.748611
+    },
+    {
+      "key": "Up",
+      "move_number": 5,
+      "timestamp": "2026-07-07T22:05:02.2051406Z",
+      "time_since_last_move": 432,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 168.18071
+    },
+    {
+      "key": "Down",
+      "move_number": 6,
+      "timestamp": "2026-07-07T22:05:03.0126457Z",
+      "time_since_last_move": 808,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 168.988525
+    },
+    {
+      "key": "Left",
+      "move_number": 7,
+      "timestamp": "2026-07-07T22:05:03.2934998Z",
+      "time_since_last_move": 281,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 169.269028
+    },
+    {
+      "key": "Up",
+      "move_number": 8,
+      "timestamp": "2026-07-07T22:05:03.9338311Z",
+      "time_since_last_move": 641,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 169.909592
+    },
+    {
+      "key": "Right",
+      "move_number": 9,
+      "timestamp": "2026-07-07T22:05:04.2377518Z",
+      "time_since_last_move": 304,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 170.213821
+    },
+    {
+      "key": "Down",
+      "move_number": 10,
+      "timestamp": "2026-07-07T22:05:04.4785993Z",
+      "time_since_last_move": 240,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 170.4539
+    },
+    {
+      "key": "Down",
+      "move_number": 11,
+      "timestamp": "2026-07-07T22:05:04.6853969Z",
+      "time_since_last_move": 208,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 170.661423
+    },
+    {
+      "key": "Down",
+      "move_number": 12,
+      "timestamp": "2026-07-07T22:05:04.8535410Z",
+      "time_since_last_move": 167,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 170.828751
+    },
+    {
+      "key": "Left",
+      "move_number": 13,
+      "timestamp": "2026-07-07T22:05:05.0945969Z",
+      "time_since_last_move": 242,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 171.070618
+    },
+    {
+      "key": "Left",
+      "move_number": 14,
+      "timestamp": "2026-07-07T22:05:05.2943168Z",
+      "time_since_last_move": 199,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 171.269516
+    },
+    {
+      "key": "Left",
+      "move_number": 15,
+      "timestamp": "2026-07-07T22:05:05.5178080Z",
+      "time_since_last_move": 224,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 171.4931
+    },
+    {
+      "key": "Right",
+      "move_number": 16,
+      "timestamp": "2026-07-07T22:05:05.9981161Z",
+      "time_since_last_move": 480,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 171.973572
+    },
+    {
+      "key": "Up",
+      "move_number": 17,
+      "timestamp": "2026-07-07T22:05:06.2202306Z",
+      "time_since_last_move": 223,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 172.196609
+    },
+    {
+      "key": "Up",
+      "move_number": 18,
+      "timestamp": "2026-07-07T22:05:06.4454979Z",
+      "time_since_last_move": 224,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 172.420624
+    },
+    {
+      "key": "Left",
+      "move_number": 19,
+      "timestamp": "2026-07-07T22:05:06.8292724Z",
+      "time_since_last_move": 384,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 172.804688
+    },
+    {
+      "key": "Up",
+      "move_number": 20,
+      "timestamp": "2026-07-07T22:05:07.0382468Z",
+      "time_since_last_move": 209,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 173.013657
+    },
+    {
+      "key": "Right",
+      "move_number": 21,
+      "timestamp": "2026-07-07T22:05:07.3408859Z",
+      "time_since_last_move": 303,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 173.31662
+    },
+    {
+      "key": "Up",
+      "move_number": 22,
+      "timestamp": "2026-07-07T22:05:07.7501737Z",
+      "time_since_last_move": 409,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 173.725754
+    },
+    {
+      "key": "Right",
+      "move_number": 23,
+      "timestamp": "2026-07-07T22:05:08.0456994Z",
+      "time_since_last_move": 296,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 174.0216
+    },
+    {
+      "key": "Down",
+      "move_number": 24,
+      "timestamp": "2026-07-07T22:05:08.8048020Z",
+      "time_since_last_move": 759,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 174.780685
+    },
+    {
+      "key": "Left",
+      "move_number": 25,
+      "timestamp": "2026-07-07T22:05:09.1266496Z",
+      "time_since_last_move": 321,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 175.101822
+    },
+    {
+      "key": "Down",
+      "move_number": 26,
+      "timestamp": "2026-07-07T22:05:09.4126001Z",
+      "time_since_last_move": 287,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 175.389038
+    },
+    {
+      "key": "Right",
+      "move_number": 27,
+      "timestamp": "2026-07-07T22:05:09.6772910Z",
+      "time_since_last_move": 264,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 175.652969
+    },
+    {
+      "key": "Up",
+      "move_number": 28,
+      "timestamp": "2026-07-07T22:05:10.0141242Z",
+      "time_since_last_move": 337,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 175.989487
+    },
+    {
+      "key": "Right",
+      "move_number": 29,
+      "timestamp": "2026-07-07T22:05:10.2376083Z",
+      "time_since_last_move": 223,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 176.212723
+    },
+    {
+      "key": "Right",
+      "move_number": 30,
+      "timestamp": "2026-07-07T22:05:10.5738887Z",
+      "time_since_last_move": 336,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 176.549042
+    },
+    {
+      "key": "Down",
+      "move_number": 31,
+      "timestamp": "2026-07-07T22:05:10.8135671Z",
+      "time_since_last_move": 240,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 176.789429
+    },
+    {
+      "key": "Left",
+      "move_number": 32,
+      "timestamp": "2026-07-07T22:05:11.5167740Z",
+      "time_since_last_move": 703,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 177.492828
+    },
+    {
+      "key": "Up",
+      "move_number": 33,
+      "timestamp": "2026-07-07T22:05:11.9489749Z",
+      "time_since_last_move": 432,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 177.924576
+    },
+    {
+      "key": "Left",
+      "move_number": 34,
+      "timestamp": "2026-07-07T22:05:12.1658709Z",
+      "time_since_last_move": 217,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 178.141861
+    },
+    {
+      "key": "Down",
+      "move_number": 35,
+      "timestamp": "2026-07-07T22:05:14.1418742Z",
+      "time_since_last_move": 1931,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": true,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 180.072937
+    }
+  ],
+  "performance_windows": [
+    {
+      "window_number": 1,
+      "timestamp_start": "2026-07-07T22:01:46.8700544Z",
+      "timestamp_end": "2026-07-07T22:01:56.8875257Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 2,
+      "timestamp_start": "2026-07-07T22:01:56.8875257Z",
+      "timestamp_end": "2026-07-07T22:02:10.8348151Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      },
+      "user_report": {
+        "emotion_reported": "none of these",
+        "other_description": "zd"
+      }
+    },
+    {
+      "window_number": 3,
+      "timestamp_start": "2026-07-07T22:02:10.8348151Z",
+      "timestamp_end": "2026-07-07T22:02:20.8349573Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 4,
+      "timestamp_start": "2026-07-07T22:02:20.8349573Z",
+      "timestamp_end": "2026-07-07T22:02:30.8813213Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 5,
+      "timestamp_start": "2026-07-07T22:02:30.8813213Z",
+      "timestamp_end": "2026-07-07T22:02:40.9189858Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 6,
+      "timestamp_start": "2026-07-07T22:02:40.9189858Z",
+      "timestamp_end": "2026-07-07T22:02:50.9609827Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 7,
+      "timestamp_start": "2026-07-07T22:02:50.9609827Z",
+      "timestamp_end": "2026-07-07T22:03:01.0049115Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 8,
+      "timestamp_start": "2026-07-07T22:03:01.0049115Z",
+      "timestamp_end": "2026-07-07T22:03:16.5269720Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      },
+      "user_report": {
+        "emotion_reported": "calm"
+      }
+    },
+    {
+      "window_number": 9,
+      "timestamp_start": "2026-07-07T22:03:16.5269720Z",
+      "timestamp_end": "2026-07-07T22:03:26.5724881Z",
+      "duration_ms": 10000,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 10,
+      "timestamp_start": "2026-07-07T22:03:26.5724881Z",
+      "timestamp_end": "2026-07-07T22:03:36.5743382Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 11,
+      "timestamp_start": "2026-07-07T22:03:36.5743382Z",
+      "timestamp_end": "2026-07-07T22:03:46.6195014Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 12,
+      "timestamp_start": "2026-07-07T22:03:46.6195014Z",
+      "timestamp_end": "2026-07-07T22:03:56.6634958Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 13,
+      "timestamp_start": "2026-07-07T22:03:56.6634958Z",
+      "timestamp_end": "2026-07-07T22:04:06.7071817Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 14,
+      "timestamp_start": "2026-07-07T22:04:06.7071817Z",
+      "timestamp_end": "2026-07-07T22:04:33.9434131Z",
+      "duration_ms": 10000,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      },
+      "user_report": {
+        "emotion_reported": "engaged"
+      }
+    },
+    {
+      "window_number": 15,
+      "timestamp_start": "2026-07-07T22:04:33.9434131Z",
+      "timestamp_end": "2026-07-07T22:04:43.9443884Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 16,
+      "timestamp_start": "2026-07-07T22:04:43.9443884Z",
+      "timestamp_end": "2026-07-07T22:04:53.9893080Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 17,
+      "timestamp_start": "2026-07-07T22:04:53.9893080Z",
+      "timestamp_end": "2026-07-07T22:05:04.0390653Z",
+      "duration_ms": 10000,
+      "metrics": {
+        "moves_in_window": 8,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 2,
+        "moves_without_box": 6,
+        "avg_time_between_moves_ms": 372,
+        "timing_variance": 55544.4375
+      },
+      "no_emotion_detected": false,
+      "emotions": [
+        {
+          "label": "engagement",
+          "intensity": "mid",
+          "vad": {
+            "valence": 0.8,
+            "arousal": 0.7,
+            "dominance": 0.8
+          }
+        }
+      ],
+      "input_metrics": {
+        "interaction_intensity": 0.8,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.471357375
+      }
+    },
+    {
+      "window_number": 18,
+      "timestamp_start": "2026-07-07T22:05:04.0390653Z",
+      "timestamp_end": "2026-07-07T22:05:14.0842549Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 26,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 5,
+        "moves_without_box": 21,
+        "avg_time_between_moves_ms": 317,
+        "timing_variance": 20185.2441
+      },
+      "no_emotion_detected": false,
+      "emotions": [
+        {
+          "label": "engagement",
+          "intensity": "mid",
+          "vad": {
+            "valence": 0.8,
+            "arousal": 0.7,
+            "dominance": 0.8
+          }
+        }
+      ],
+      "input_metrics": {
+        "interaction_intensity": 1.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.284149557
+      }
+    },
+    {
+      "window_number": 19,
+      "timestamp_start": "2026-07-07T22:05:14.0842549Z",
+      "timestamp_end": "2026-07-07T22:05:14.1428825Z",
+      "duration_ms": 57,
+      "metrics": {
+        "moves_in_window": 1,
+        "boxes_placed_in_window": 1,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 1,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": false,
+      "emotions": [
+        {
+          "label": "calm",
+          "intensity": "high",
+          "vad": {
+            "valence": 0.85,
+            "arousal": 0.15,
+            "dominance": 0.75
+          }
+        }
+      ],
+      "input_metrics": {
+        "interaction_intensity": 0.1,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 1.0,
+        "interaction_instability": 0.0
+      }
+    }
+  ],
+  "level_summary": {
+    "boxes_total": 1,
+    "boxes_placed_correctly": 1,
+    "boxes_stuck": 0,
+    "level_completed": true,
+    "total_moves": 35,
+    "total_undos": 0,
+    "total_time_ms": 180068,
+    "total_idle_time_ms": 0
+  }
+}

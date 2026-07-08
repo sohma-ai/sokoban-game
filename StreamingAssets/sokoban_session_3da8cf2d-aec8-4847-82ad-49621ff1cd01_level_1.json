@@ -1,0 +1,517 @@
+{
+  "session_id": "3da8cf2d-aec8-4847-82ad-49621ff1cd01",
+  "player_id": "2a81c35e9bbc4bbcd8aaf3acc147b1522c3da8eb",
+  "level": 1,
+  "timestamp_start": "2026-07-08T08:24:35.9187537Z",
+  "timestamp_end": "2026-07-08T08:25:18.9144771Z",
+  "window_duration_ms": 10000,
+  "keypresses": [
+    {
+      "key": "Right",
+      "move_number": 1,
+      "timestamp": "2026-07-08T08:24:59.6783169Z",
+      "time_since_last_move": 0,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 22.316452
+    },
+    {
+      "key": "Right",
+      "move_number": 2,
+      "timestamp": "2026-07-08T08:24:59.9770091Z",
+      "time_since_last_move": 301,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 22.6178455
+    },
+    {
+      "key": "Left",
+      "move_number": 3,
+      "timestamp": "2026-07-08T08:25:03.9604926Z",
+      "time_since_last_move": 3984,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 26.6019039
+    },
+    {
+      "key": "Left",
+      "move_number": 4,
+      "timestamp": "2026-07-08T08:25:04.3138616Z",
+      "time_since_last_move": 353,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 26.9548435
+    },
+    {
+      "key": "Left",
+      "move_number": 5,
+      "timestamp": "2026-07-08T08:25:04.7212342Z",
+      "time_since_last_move": 408,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 27.362608
+    },
+    {
+      "key": "Down",
+      "move_number": 6,
+      "timestamp": "2026-07-08T08:25:05.0652392Z",
+      "time_since_last_move": 344,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 27.70659
+    },
+    {
+      "key": "Left",
+      "move_number": 7,
+      "timestamp": "2026-07-08T08:25:05.4011649Z",
+      "time_since_last_move": 336,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 28.042696
+    },
+    {
+      "key": "Down",
+      "move_number": 8,
+      "timestamp": "2026-07-08T08:25:05.7287773Z",
+      "time_since_last_move": 327,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 28.3698845
+    },
+    {
+      "key": "Down",
+      "move_number": 9,
+      "timestamp": "2026-07-08T08:25:06.0098911Z",
+      "time_since_last_move": 281,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 28.6507664
+    },
+    {
+      "key": "Right",
+      "move_number": 10,
+      "timestamp": "2026-07-08T08:25:06.5055906Z",
+      "time_since_last_move": 496,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 29.146574
+    },
+    {
+      "key": "Right",
+      "move_number": 11,
+      "timestamp": "2026-07-08T08:25:07.6082662Z",
+      "time_since_last_move": 1073,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 30.2194767
+    },
+    {
+      "key": "Right",
+      "move_number": 12,
+      "timestamp": "2026-07-08T08:25:08.1848095Z",
+      "time_since_last_move": 576,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 30.79518
+    },
+    {
+      "key": "Up",
+      "move_number": 13,
+      "timestamp": "2026-07-08T08:25:08.7610179Z",
+      "time_since_last_move": 576,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 31.371027
+    },
+    {
+      "key": "Up",
+      "move_number": 14,
+      "timestamp": "2026-07-08T08:25:09.2118020Z",
+      "time_since_last_move": 449,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 31.8202763
+    },
+    {
+      "key": "Right",
+      "move_number": 15,
+      "timestamp": "2026-07-08T08:25:09.9937130Z",
+      "time_since_last_move": 784,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 32.6041145
+    },
+    {
+      "key": "Up",
+      "move_number": 16,
+      "timestamp": "2026-07-08T08:25:10.3529653Z",
+      "time_since_last_move": 359,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 32.9630127
+    },
+    {
+      "key": "Left",
+      "move_number": 17,
+      "timestamp": "2026-07-08T08:25:10.8963853Z",
+      "time_since_last_move": 544,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 33.50715
+    },
+    {
+      "key": "Right",
+      "move_number": 18,
+      "timestamp": "2026-07-08T08:25:11.3858760Z",
+      "time_since_last_move": 489,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 33.9958038
+    },
+    {
+      "key": "Up",
+      "move_number": 19,
+      "timestamp": "2026-07-08T08:25:11.8084691Z",
+      "time_since_last_move": 423,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 34.4191246
+    },
+    {
+      "key": "Left",
+      "move_number": 20,
+      "timestamp": "2026-07-08T08:25:12.1124647Z",
+      "time_since_last_move": 304,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 34.7230148
+    },
+    {
+      "key": "Left",
+      "move_number": 21,
+      "timestamp": "2026-07-08T08:25:12.4095524Z",
+      "time_since_last_move": 297,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 35.01982
+    },
+    {
+      "key": "Down",
+      "move_number": 22,
+      "timestamp": "2026-07-08T08:25:15.3927381Z",
+      "time_since_last_move": 2983,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 38.00312
+    },
+    {
+      "key": "Down",
+      "move_number": 23,
+      "timestamp": "2026-07-08T08:25:18.9139544Z",
+      "time_since_last_move": 3497,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": true,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 41.5003166
+    }
+  ],
+  "performance_windows": [
+    {
+      "window_number": 1,
+      "timestamp_start": "2026-07-08T08:24:35.9222645Z",
+      "timestamp_end": "2026-07-08T08:24:45.9374491Z",
+      "duration_ms": 10000,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      }
+    },
+    {
+      "window_number": 2,
+      "timestamp_start": "2026-07-08T08:24:45.9374491Z",
+      "timestamp_end": "2026-07-08T08:24:57.3595241Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 0,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": true,
+      "emotions": [],
+      "input_metrics": {
+        "interaction_intensity": 0.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 0.0,
+        "interaction_instability": 0.0
+      },
+      "user_report": {
+        "emotion_reported": "calm"
+      }
+    },
+    {
+      "window_number": 3,
+      "timestamp_start": "2026-07-08T08:24:57.3595241Z",
+      "timestamp_end": "2026-07-08T08:25:07.3906302Z",
+      "duration_ms": 10001,
+      "metrics": {
+        "moves_in_window": 10,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 3984,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 0,
+        "moves_without_box": 10,
+        "avg_time_between_moves_ms": 683,
+        "timing_variance": 1225217.75
+      },
+      "no_emotion_detected": false,
+      "emotions": [
+        {
+          "label": "engagement",
+          "intensity": "high",
+          "vad": {
+            "valence": 0.8,
+            "arousal": 0.7,
+            "dominance": 0.8
+          }
+        }
+      ],
+      "input_metrics": {
+        "interaction_intensity": 1.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.3984,
+        "performance_quality": 0.0,
+        "interaction_instability": 1.0
+      }
+    },
+    {
+      "window_number": 4,
+      "timestamp_start": "2026-07-08T08:25:07.3906302Z",
+      "timestamp_end": "2026-07-08T08:25:17.4146561Z",
+      "duration_ms": 10000,
+      "metrics": {
+        "moves_in_window": 12,
+        "boxes_placed_in_window": 0,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 2983,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 3,
+        "moves_without_box": 9,
+        "avg_time_between_moves_ms": 738,
+        "timing_variance": 501309.6
+      },
+      "no_emotion_detected": false,
+      "emotions": [
+        {
+          "label": "engagement",
+          "intensity": "high",
+          "vad": {
+            "valence": 0.8,
+            "arousal": 0.7,
+            "dominance": 0.8
+          }
+        }
+      ],
+      "input_metrics": {
+        "interaction_intensity": 1.0,
+        "error_rate": 0.0,
+        "pause_frequency": 0.2983,
+        "performance_quality": 0.0,
+        "interaction_instability": 1.0
+      }
+    },
+    {
+      "window_number": 5,
+      "timestamp_start": "2026-07-08T08:25:17.4146561Z",
+      "timestamp_end": "2026-07-08T08:25:18.9139544Z",
+      "duration_ms": 1499,
+      "metrics": {
+        "moves_in_window": 1,
+        "boxes_placed_in_window": 1,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 1,
+        "moves_without_box": 0,
+        "avg_time_between_moves_ms": 0,
+        "timing_variance": 0.0
+      },
+      "no_emotion_detected": false,
+      "emotions": [
+        {
+          "label": "calm",
+          "intensity": "high",
+          "vad": {
+            "valence": 0.85,
+            "arousal": 0.15,
+            "dominance": 0.75
+          }
+        }
+      ],
+      "input_metrics": {
+        "interaction_intensity": 0.1,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 1.0,
+        "interaction_instability": 0.0
+      }
+    }
+  ],
+  "level_summary": {
+    "boxes_total": 1,
+    "boxes_placed_correctly": 1,
+    "boxes_stuck": 0,
+    "level_completed": true,
+    "total_moves": 23,
+    "total_undos": 0,
+    "total_time_ms": 41499,
+    "total_idle_time_ms": 6967
+  }
+}
