@@ -1,0 +1,159 @@
+{
+  "session_id": "2e33fa48-4353-4289-9bbb-115c0792b070",
+  "run_session_id": "run_62096af59b9f",
+  "player_id": "2a81c35e9bbc4bbcd8aaf3acc147b1522c3da8eb",
+  "level": 1,
+  "timestamp_start": "2026-09-09T19:16:44.5816638Z",
+  "timestamp_end": "2026-09-09T19:16:48.8583194Z",
+  "window_duration_ms": 10000,
+  "keypresses": [
+    {
+      "key": "Right",
+      "move_number": 1,
+      "timestamp": "2026-09-09T19:16:46.5547887Z",
+      "time_since_last_move": 0,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 1.977622
+    },
+    {
+      "key": "Right",
+      "move_number": 2,
+      "timestamp": "2026-09-09T19:16:46.9041651Z",
+      "time_since_last_move": 352,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 2.32986116
+    },
+    {
+      "key": "Down",
+      "move_number": 3,
+      "timestamp": "2026-09-09T19:16:47.2559901Z",
+      "time_since_last_move": 352,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 2.68158245
+    },
+    {
+      "key": "Left",
+      "move_number": 4,
+      "timestamp": "2026-09-09T19:16:47.7211227Z",
+      "time_since_last_move": 464,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 3.14547753
+    },
+    {
+      "key": "Up",
+      "move_number": 5,
+      "timestamp": "2026-09-09T19:16:48.4396676Z",
+      "time_since_last_move": 720,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 3.865757
+    },
+    {
+      "key": "Left",
+      "move_number": 6,
+      "timestamp": "2026-09-09T19:16:48.6239551Z",
+      "time_since_last_move": 184,
+      "with_box": false,
+      "box_stuck": false,
+      "box_placed_correctly": false,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 4.04983139
+    },
+    {
+      "key": "Down",
+      "move_number": 7,
+      "timestamp": "2026-09-09T19:16:48.8552749Z",
+      "time_since_last_move": 232,
+      "with_box": true,
+      "box_stuck": false,
+      "box_placed_correctly": true,
+      "same_direction_as_last": false,
+      "undo_move": false,
+      "back_and_forth": false,
+      "error_severity": "none",
+      "game_time": 4.281487
+    }
+  ],
+  "performance_windows": [
+    {
+      "window_number": 1,
+      "timestamp_start": "2026-09-09T19:16:44.5851935Z",
+      "timestamp_end": "2026-09-09T19:16:48.8568078Z",
+      "duration_ms": 4281,
+      "metrics": {
+        "moves_in_window": 7,
+        "boxes_placed_in_window": 1,
+        "boxes_stuck_in_window": 0,
+        "undos_in_window": 0,
+        "idle_time_ms": 0,
+        "major_errors": 0,
+        "minor_errors": 0,
+        "moves_with_box": 2,
+        "moves_without_box": 5,
+        "avg_time_between_moves_ms": 329,
+        "timing_variance": 44405.55
+      },
+      "no_emotion_detected": false,
+      "emotions": [
+        {
+          "label": "engagement",
+          "intensity": "high",
+          "vad": {
+            "valence": 0.8,
+            "arousal": 0.7,
+            "dominance": 0.8
+          }
+        }
+      ],
+      "input_metrics": {
+        "interaction_intensity": 0.7,
+        "error_rate": 0.0,
+        "pause_frequency": 0.0,
+        "performance_quality": 1.0,
+        "interaction_instability": 0.4214525
+      }
+    }
+  ],
+  "level_summary": {
+    "boxes_total": 1,
+    "boxes_placed_correctly": 1,
+    "boxes_stuck": 0,
+    "level_completed": true,
+    "total_moves": 7,
+    "total_undos": 0,
+    "total_time_ms": 4280,
+    "total_idle_time_ms": 0
+  }
+}
